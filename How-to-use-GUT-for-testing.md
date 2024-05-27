@@ -6,7 +6,7 @@ Please remember to do this before every commit in order to test whether everythi
 
 # How to add tests
 
-When you want to test a script or a scene, add a script to the folder res://test/unit or res://test/integration.
+When you want to test a script or a scene, add a GDscript to the folder res://test/unit or res://test/integration.
 The name of the file has to start with **test_** and should explain what is tested.
 The script has to extend the **GutTest** class.
 
