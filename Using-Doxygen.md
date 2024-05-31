@@ -10,7 +10,10 @@ Document the code in the way described [here](https://www.doxygen.nl/manual/docb
 
 ## Generate Documentation
 
-To generate documentation go to main directory (where the "Doxyfile" is located) and run the command "doxygen".
+To generate documentation go to main directory (where the "Doxyfile" is located) and run the command 
+'''console
+doxygen
+'''
 This will generate all documentation in the doxygen folder
 
 ## Editing the Doxyfile
