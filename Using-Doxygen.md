@@ -1,0 +1,18 @@
+# Installation
+
+For the installation see [here](https://www.doxygen.nl/manual/install.html).
+
+# Usage
+
+## Document Code
+
+Document the code in the way described [here](https://www.doxygen.nl/manual/docblocks.html).
+
+## Generate Documentation
+
+To generate documentation go to main directory (where the "Doxyfile" is located) and run the command "doxygen".
+This will generate all documentation in the doxygen folder
+
+## Editing the Doxyfile
+
+You can edit the Doxyfile file to change the behaviour of doxygen, but I have zero knowledge about this.
