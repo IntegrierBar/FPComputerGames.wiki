@@ -38,6 +38,28 @@ public void TestCasesWithCustomTestName(int a, double b, int c, int expect)
 
 ```
 
+## Stages
+
+For each testing script you can specify functions that are run before and after all or each test function like described [here](https://mikeschulze.github.io/gdUnit4/testing/hooks/).
+
+To do this simply write [Before], [After], [BeforeTest] or [AfterTest] above the function:
+
+```C#
+[TestSuite]
+public class ExampleTest
+{
+    private Godot.Node _test_data;
+
+    [BeforeTest]
+    public void SetupTest()
+    {
+        // initalizize you test data here
+        _test_data = new Godot.Node();
+    }
+}
+```
+
+
 # Running Tests
 
 To Run the test switch from the Scene tab to the GDUnit tab. <br>
