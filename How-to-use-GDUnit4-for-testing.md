@@ -85,7 +85,7 @@ public class ExampleTest
         // initalizize the Node (use AutoFree so we dont have to worry about orphans)
         _data= AutoFree(new NodeWithSignal);
         _data.Signal += () => emited = true;
-        _data.Signal += () => int++;
+        _data.Signal += () => int+=1;
     }
 
     [TestCase]
