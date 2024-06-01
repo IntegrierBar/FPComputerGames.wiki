@@ -59,6 +59,45 @@ public class ExampleTest
 }
 ```
 
+## Detecting Signals
+
+If I understood correctly then signal detection is not supported, but there is a workaround to detect if or how often a signal has been emitted:
+
+Add an int or bool to the test class that is supposed to count/detect how often a signal got emitted. <br>
+Then in the [BeforeTest] function we connect a custom function to the signal that increases this variable/sets the bool to true:
+```C#
+using GdUnit4;
+using Godot;
+using static GdUnit4.Assertions;
+
+// Say the signal we want to check is called "Signal" inside the class NodeWithSignal that extens Node
+[TestSuite]
+public class ExampleTest
+{
+    private NodeWithSignal _data;
+
+    private bool emited = false;
+    private int count = 0;
+
+    [BeforeTest]
+    public void SetupTest()
+    {
+        // initalizize the Node (use AutoFree so we dont have to worry about orphans)
+        _data= AutoFree(new NodeWithSignal);
+        _data.Signal += () => emited = true;
+        _data.Signal += () => int++;
+    }
+
+    [TestCase]
+    public void TestSignal()
+    {
+        _data.FunctionThatEmitsSignal();
+
+        AssertBool(emited).IsEqual(true);
+        AssertThat(count).IsEqual(1);
+    }
+}
+```
 
 # Running Tests
 
