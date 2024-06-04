@@ -1,3 +1,5 @@
+## We currently do not use GUT anymore and switched to GDUnit4!
+
 A more extensive tutorial can be found [here](https://gut.readthedocs.io/en/latest/index.html).
 
 To use GUT, click on the GUT tab at the bottom of the editor. <br>
