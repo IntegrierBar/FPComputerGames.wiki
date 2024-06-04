@@ -8,7 +8,7 @@ For the installation see [here](https://www.doxygen.nl/manual/install.html).
 
 Document the code in the way described [here](https://www.doxygen.nl/manual/docblocks.html).
 
-For mamber variables and such, use 
+For member variables and such, use 
 ```C#
 private float b ///< COMMENT HERE
 ```
