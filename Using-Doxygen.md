@@ -8,6 +8,22 @@ For the installation see [here](https://www.doxygen.nl/manual/install.html).
 
 Document the code in the way described [here](https://www.doxygen.nl/manual/docblocks.html).
 
+For mamber variables and such, use 
+```C#
+private float b ///< COMMENT HERE
+```
+
+For functions write a Comment block directly above:
+```C#
+/**
+COMMENT HERE
+*/
+public void DoSomething()
+{
+
+} 
+```
+
 ## Generate Documentation
 
 To generate documentation go to main directory (where the "Doxyfile" is located) and run the command 
