@@ -1,6 +1,6 @@
 # Installation
 
-For the installation see [here](https://www.doxygen.nl/manual/install.html).
+For the installation see [here](https://www.doxygen.nl/download.html) or [here](https://www.doxygen.nl/manual/install.html).
 
 # Usage
 
