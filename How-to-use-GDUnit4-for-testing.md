@@ -26,6 +26,8 @@ public class GdUnitExampleTest
 
 If you want a [parametrized test](https://mikeschulze.github.io/gdUnit4/advanced_testing/paramerized_tests/) the function needs arguments and each test case gets its own [TestCase(DATA)]. You can also add a custom name there
 
+**IMPORTANT: PARAMETRIZED TESTS ONLY WORK WHEN USING MULTIPLE TESTCASES: OTHERWISE IT CRASHES**
+
 Example:
 ```C#
 [TestCase(1, 2, 3, 6, TestName = "TestCaseA")]
