@@ -1,6 +1,8 @@
 # Installation
 
-For the installation see [here](https://www.doxygen.nl/manual/install.html).
+For the installation see [here](https://www.doxygen.nl/manual/install.html).  
+
+You will also need to install [graphviz](https://www.graphviz.org/) and add it to PATH, since it is used to generate class diagrams
 
 # Usage
 
